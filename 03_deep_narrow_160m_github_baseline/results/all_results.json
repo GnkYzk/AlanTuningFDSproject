@@ -1,0 +1,131 @@
+[
+  {
+    "job": {
+      "precision": "fp16",
+      "attention": "sdpa",
+      "limit": null,
+      "batch_size": 16,
+      "tasks": [
+        "hellaswag",
+        "piqa",
+        "arc_easy",
+        "arc_challenge"
+      ],
+      "repo": "/kaggle/input/datasets/etozherobert/miniple-source-code/miniple-source/miniple-challenge",
+      "data_dir": "/kaggle/input/datasets/etozherobert/miniple-training-data-3b",
+      "tokenizer_sha256": "78025606dd6a505cd74f4b187866bf5540ee83239131aa2f1ddefdfd2e104272",
+      "attention_sha256": "53fbc80c7a58d4a5777211abd736ed64be8ab0826abe17e93db44fa440c9d95d",
+      "tokenizer_utils_sha256": "1c7bbc017a76b06a7af1e8750d0a808de9bb5ec6542e303c59ca49e10cf5d0b4",
+      "evaluator_sha256": "7f92ecff6ebeb032d1cee3fec6d8c2aa92f79ad90f77095c027c95c9e53bba84",
+      "name": "ex3",
+      "checkpoint": "/kaggle/input/datasets/arthurdoubler/fds-part2-checkpoints/ex3.pt",
+      "model_path": "/kaggle/input/datasets/arthurdoubler/fds-part2-checkpoints/source_codes/source_codes/MiniPLE_Experiments_1_to_6/03_deep_narrow_160m_github_baseline/model.py",
+      "model_sha256": "d70bc99300269656c2ef5e1c61b4f2f922a044b2b9cfa92367e4b3f297e616c1",
+      "checkpoint_bytes": 1560414261,
+      "checkpoint_mtime_ns": 1796998246836000000,
+      "out": "/kaggle/working/miniple_benchmarks_ex3_full/ex3.json"
+    },
+    "model": "ex3",
+    "checkpoint": "/kaggle/input/datasets/arthurdoubler/fds-part2-checkpoints/ex3.pt",
+    "step": 18310,
+    "trained_tokens": 2999910400,
+    "params": 160381272,
+    "model_config": {
+      "architecture_version": 4,
+      "vocab_size": 32768,
+      "max_seq_len": 2048,
+      "n_layers": 24,
+      "d_model": 576,
+      "d_ff": 2432,
+      "n_heads": 9,
+      "n_kv_heads": 3,
+      "head_dim": 64,
+      "local_window": 256,
+      "attention_pattern": "GLLGLLGLLGLLGLLGLLGLLGLL",
+      "global_nope": true,
+      "ple_dim": 64,
+      "dropout": 0.0,
+      "rope_base": 10000.0,
+      "rms_eps": 1e-06,
+      "attn_backend": "sdpa",
+      "loss_backend": "chunked",
+      "ce_chunk_size": 2048,
+      "gradient_checkpointing": false
+    },
+    "zero_shot": true,
+    "limit": null,
+    "dataset_revisions": {
+      "Rowan/hellaswag": "218ec52e09a7e7462a5400043bb9a69a41d06b76",
+      "baber/piqa": "142f6d7367fd9877f0fb3b5734ea6a545f54cdd1",
+      "allenai/ai2_arc": "210d026faf9955653af8916fad021475a3f00453"
+    },
+    "truncated_requests": 0,
+    "results": {
+      "hellaswag": {
+        "name": "hellaswag",
+        "alias": "hellaswag",
+        "sample_len": 10042,
+        "acc,none": 0.2985461063533161,
+        "acc_stderr,none": 0.004566850421253321,
+        "acc_norm,none": 0.3350926110336586,
+        "acc_norm_stderr,none": 0.004710581496639328
+      },
+      "piqa": {
+        "name": "piqa",
+        "alias": "piqa",
+        "sample_len": 1838,
+        "acc,none": 0.6452665941240479,
+        "acc_stderr,none": 0.011162617854280254,
+        "acc_norm,none": 0.6332970620239391,
+        "acc_norm_stderr,none": 0.011243625019038382
+      },
+      "arc_easy": {
+        "name": "arc_easy",
+        "alias": "arc_easy",
+        "sample_len": 2376,
+        "acc,none": 0.5324074074074074,
+        "acc_stderr,none": 0.010238210368801978,
+        "acc_norm,none": 0.4793771043771044,
+        "acc_norm_stderr,none": 0.010251052755716096
+      },
+      "arc_challenge": {
+        "name": "arc_challenge",
+        "alias": "arc_challenge",
+        "sample_len": 1172,
+        "acc,none": 0.22525597269624573,
+        "acc_stderr,none": 0.012207839995407479,
+        "acc_norm,none": 0.2551194539249147,
+        "acc_norm_stderr,none": 0.012739038695202038
+      }
+    },
+    "n_samples": {
+      "hellaswag": {
+        "original": 10042,
+        "effective": 10042
+      },
+      "piqa": {
+        "original": 1838,
+        "effective": 1838
+      },
+      "arc_easy": {
+        "original": 2376,
+        "effective": 2376
+      },
+      "arc_challenge": {
+        "original": 1172,
+        "effective": 1172
+      }
+    },
+    "versions": {
+      "arc_challenge": 1.0,
+      "arc_easy": 1.0,
+      "hellaswag": 1.0,
+      "piqa": 1.0
+    },
+    "evaluation_seconds": 282.885067383,
+    "peak_gpu_gib": 0.9445853233337402,
+    "gpu": "Tesla T4",
+    "torch_version": "2.11.0+cu130",
+    "lm_eval_version": "0.4.14.dev0"
+  }
+]
