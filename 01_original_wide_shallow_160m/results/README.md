@@ -1,6 +1,6 @@
 # Shallow 160M — Training and Evaluation Results
 
-This folder contains the training and zero-shot evaluation results for the **shallow 160M MiniPLE model (E4)**, which uses 18 Transformer layers and approximately 160M parameters.
+This folder contains the training and zero-shot evaluation results for the **shallow 160M MiniPLE model (E1)**, which uses 18 Transformer layers and approximately 160M parameters.
 
 ### Training Metrics
 
